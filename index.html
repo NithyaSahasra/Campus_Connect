@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IIT_ISM Student Connect - Login</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Page Heading -->
+  <h1 class="page-heading">IIT ISM STUDENT CONNECT</h1>
+
+  <div class="container">
+    <!-- Left Side (Login + Instructions) -->
+    <div class="left-panel">
+      <!-- Logo -->
+      <div class="logo">
+        <img src="iitism_logo.png" alt="IITISM Student Connect Logo">
+      </div>
+
+      <!-- Login Card -->
+      <div class="login-card">
+        <h2>IIT ISM Student Connect</h2>
+        <p class="subtitle">Login with your campus email ID</p>
+
+        <!-- Step 1: Enter Email -->
+        <form id="emailForm">
+          <label for="email">Enter your Email</label>
+          <input type="email" id="email" placeholder="xxxxxxx@iitism.ac.in" required>
+          <button type="submit" class="btn">Get OTP</button>
+        </form>
+
+        <!-- Step 2: Enter OTP -->
+        <form id="otpForm" style="display:none;">
+          <label for="otp">Enter OTP</label>
+          <input type="text" id="otp" placeholder="Enter OTP" required>
+          <button type="submit" class="btn">Verify OTP</button>
+        </form>
+      </div>
+        
+      <!-- Instructions Card -->
+      <div class="instructions-card">
+        <h3><i class="fa-solid fa-circle-info"></i> Important Instructions</h3>
+        <ul>
+          <li>Please enter your <strong>@iitism.ac.in</strong> email ID only. Other email IDs will not be accepted.</li>
+          <li>If you face any issues, please contact <a href="mailto:support@iitismconnect.in">support@iitismconnect.in</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Right Side (Image) -->
+    <div class="right-panel">
+      <img src="login_image.jpg" alt="Login Illustration">
+    </div>
+  </div>
+
+  <!-- Link to external JS file -->
+  <script src="script.js"></script>
+</body>
+</html>

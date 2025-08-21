@@ -1,0 +1,365 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f9fafb;
+    color: #333;
+  }
+  /* 🌐 Global Styles */
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f8ff; /* Alice Blue */
+    color: #1e3a5f; /* Deep Blue for text */
+  }
+  /* ===== Navbar ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0d47a1;
+    padding: 10px 30px;
+    color: white;
+  }
+  
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .nav-logo-img {
+    width: 40px;
+    height: auto;
+    border-radius: 8px;
+  }
+  
+  .nav-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  
+  .nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-links li a:hover {
+    color: #90caf9;
+  }
+  
+  header h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 600;
+  }
+  
+  /* Sections */
+  section {
+    padding: 50px 20px;
+    text-align: center;
+    background: #e6f7ff; /* Very light blue background */
+    border-radius: 12px;
+    margin: 30px auto;
+    max-width: 1100px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+  
+  section h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #0077b6; /* Ocean Blue */
+  }
+  /* ===== Categories Section ===== */
+  .categories {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 80px;
+    background: #f0f9ff; /* soft light blue background */
+    gap: 40px;
+  }
+  
+  
+  
+  
+  
+  /* Footer */
+  footer {
+    position: relative;
+    color: #e0f7fa;
+    padding: 40px 20px;
+    margin-top: 50px;
+    overflow: hidden;
+  }
+  
+  /* Background Image with blur */
+  footer::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: url("https://piyushmittal578.github.io/college_petition_web/i3.jpg") no-repeat center/cover;
+    filter: blur(6px) brightness(0.4);
+    z-index: 0;
+  }
+  
+  /* Footer content */
+  .footer-container {
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+  
+  /* Footer Headings */
+  footer h4 {
+    color: #b3e5fc;
+    margin-bottom: 15px;
+    text-shadow: 0 0 8px rgba(173, 216, 230, 0.8); /* Glow effect */
+  }
+  
+  /* Footer Paragraphs + Links */
+  footer p, footer li a {
+    color: #e0f7fa;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    text-shadow: 0 0 6px rgba(173, 216, 230, 0.6); /* Subtle glow */
+  }
+  
+  footer li {
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  
+  footer li a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 10px #5cc9f5; /* Stronger glow on hover */
+  }
+  
+  
+  /* Navbar */
+  header {
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  header h1 {
+    color: #2563eb;
+    font-size: 22px;
+    margin: 0;
+  }
+  
+  nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    color: #2563eb;
+  }
+  
+  /* Hero Section with Background Image */
+  .hero {
+    position: relative;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    background: url("https://cdn-images-1.medium.com/v2/resize:fit:1200/1*11TC4AOwlk8uVu290YhpjA.jpeg") no-repeat center center/cover;
+  }
+  
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(5px);
+  }
+  
+  .hero-content {
+    position: relative;
+    z-index: 2;
+  }
+  
+  .hero h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+  }
+  
+  .hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+  
+  .hero button {
+    background: white;
+    color: #2563eb;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  .hero button:hover {
+    background: #e2e8f0;
+  }
+  
+  /* Latest Questions with Side Image */
+  .latest-questions {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+  }
+  
+  .questions {
+    flex: 2;
+  }
+  
+  .latest-questions h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: bold;
+  }
+  
+  .question {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  }
+  
+  .tag {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 4px 10px;
+    font-size: 12px;
+    border-radius: 12px;
+    background: #e0f2fe;
+    color: #0369a1;
+  }
+  
+  .side-image {
+    flex: 1;
+  }
+  
+  .side-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+  
+  /* Categories with Left Illustration */
+  .categories {
+    background: #f1f5f9;
+    padding: 50px 20px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .categories h3 {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+  
+  .category-content {
+    flex: 2;
+    text-align: center;
+  }
+  
+  .category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .category {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+  }
+  
+  .category:hover {
+    background: #dbeafe;
+    color: #1e40af;
+  }
+  
+  .categories .side-image.left {
+    flex: 1;
+  }
+  
+  .categories .side-image.left img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+  
+  /* Footer */
+  footer {
+    position: relative;
+    background: #1e293b;
+    color: #f1f5f9;
+    padding: 40px 20px;
+    margin-top: 50px;
+    overflow: hidden;
+  }
+  
+  /* Background Image with blur */
+  footer::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: url("https://piyushmittal578.github.io/college_petition_web/i3.jpg") no-repeat center/cover;
+    filter: blur(6px) brightness(0.5); /* Blur + darken for readability */
+    z-index: 0;
+  }
+  
+  /* Make text appear above the blurred background */
+  .footer-container {
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+  }

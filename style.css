@@ -1,0 +1,216 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body {
+  /* Blue gradient background for full page */
+  background: linear-gradient(135deg, #1a4cbf, #3b6edc, #6ba1f2);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+/* Heading Animation */
+.page-heading {
+    text-align: center;
+    color: #fff;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
+    opacity: 0;
+    transform: translateY(-20px);
+    animation: fadeSlideIn 1.2s ease forwards;
+  }
+  
+  @keyframes fadeSlideIn {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Responsive */
+  @media (max-width: 900px) {
+    .page-heading {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .page-heading {
+      font-size: 24px;
+      margin-bottom: 15px;
+    }
+  }
+  
+.container {
+  display: flex;
+  max-width: 1100px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05); /* Slightly transparent to show blue behind */
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  overflow: hidden;
+}
+
+/* Left Panel */
+.left-panel {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Blurred Background */
+/* Blurred & Visible Background */
+.left-panel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('https://pbs.twimg.com/profile_images/736328563260063744/VdLbFuSc_400x400.jpg');
+  background-size: cover;
+  background-position: center;
+  /* Less blur, slightly dark */
+  filter: blur(4px) brightness(0.6);
+  z-index: 0;
+}
+
+
+.left-panel > * {
+  position: relative;
+  z-index: 1;
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.logo img {
+  max-width: 120px;
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+.login-card h2 {
+  color: #1a4cbf;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.login-card .subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+form label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 20px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #1a4cbf;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #153a91;
+}
+
+/* Instructions Card */
+.instructions-card {
+  background: rgba(240, 246, 255, 0.85);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.instructions-card h3 {
+  color: #1a4cbf;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.instructions-card ul {
+  list-style: none;
+}
+
+.instructions-card li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+.instructions-card a {
+  color: #1a4cbf;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Right Panel */
+.right-panel {
+  flex: 1;
+  background: 
+  80%
+  #d3eaf2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.right-panel img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+  .right-panel {
+    display: none;
+  }
+  .left-panel {
+    width: 100%;
+  }
+}
